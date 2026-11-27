@@ -1,0 +1,122 @@
+<html>
+    <head>
+        <meta charset="utf-8">
+        <title>Lesson 2: How to Use AI</title>
+        <style>
+body {
+    overflow: clip;
+    background-color: rgb(30, 80, 30);
+}
+#side {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 200px;
+	height: 100%;
+	background-color: rgb(30, 189, 141);
+}
+.module {
+    position: relative;
+    margin: 0;
+    padding: 0;
+    width: calc(100% - 200px);
+    left: 200px;
+    height: auto;
+}
+#module-1 {
+    background-color: rgb(91, 235, 223);
+}
+#module-2 {
+    background-color: rgb(215, 180, 60);
+}
+#module-3 {
+    background-color: rgb(75, 80, 170);
+}
+#module-4 {
+    background-color: rgb(255, 190, 200);
+}
+#next {
+    display: flex;
+    text-align: center;
+    background-color: black;
+    color: white;
+    width: 50px;
+    height: auto;
+    position: absolute;
+    right: 20px;
+    bottom: 20px;
+    cursor: pointer;
+}
+        </style>
+    </head>
+    <body>
+        <nav id="side" aria-label="side-bar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lesson1.html">Lesson 1: AI Fundamentals</a></li>
+                <li><a href="lesson2.html">Lesson 2: How to Use AI</a></li>
+                <li><a href="lesson3.html">Lesson 3: AI Ethics</a></li>
+                <li><a href="reference.html">Reference Page</a></li>
+            </ul>
+        </nav>
+        <div id="module-1" class="module">
+            <h1>The Steps to Using AI Effectively</h1>
+            <h4>Step 1: Prepare</h4>
+            <p>It's generally not the best idea to just jump straight into the search bar of an AI without
+                first knowing exactly what it is you need to achieve. Take a minute to ask yourself these questions:
+            </p>
+            <ul>
+                <li><strong>What</strong> do I want to achieve with the results?</li>
+                <li><strong>Who</strong> will look at the results? In other words, what is my audience?</li>
+                <li><strong>What</strong> do I want the AI to give me?</li>
+                <li><strong>What</strong> format should the results be in?</li>
+            </ul>
+        </div>
+        <div id="module-2" class="module">
+            <h4>Step 2: Choose your AI</h4>
+            <p>Different AI models are better at other things. Here's a small guide: </p>
+            <table>
+                <tr>
+                    <th>Copilot</th>
+                    <th>ChatGPT</th>
+                    <th>Claude</th>
+                    <th>Gemini</th>
+                </tr>
+                <tr>
+                    <td>Useful for work inside of a document, especially within Microsoft.</td>
+                    <td>Excels at planning, formatting, and generating text.</td>
+                    <td>Best for coding and looking through long documents.</td>
+                    <td>Perfect for integration in the Google environment and web searching.</td>
+                </tr>
+            </table>
+            <p>In addition, if you try out an AI model for something else, like image creation,
+                it is a good idea to try multiple models to see which one works best for you.
+            </p>
+        </div>
+        <div id="module-3" class="module">
+            <h4>Step 3: Build your prompt</h4>
+            <p>In your prompt, you'll want to include the answers to the questions you asked yourself above.
+                In addition, giving an example is a great idea. Specifics work best. Which prompt below do you think is best?
+            </p>
+            <ul>
+                <li>Write a detailed poem about nature in free verse, at a maximum of 300 words.</li>
+                <li>Write a short story about a robot.</li>
+                <li>I need to present a report on my company's monthly performance. Can you take a look at
+                    this document and tell me about total income, total expenses, and present other important data
+                    in a chart?
+                </li>
+            </ul>
+        </div>
+        <div id="module-4" class="module">
+            <h4>Step 4: Make it a conversation!</h4>
+            <p>AI is really likely not to get it right on the first try, but don't worry! It's easy to type in,
+                "Hey, this is wrong!" and then explain what went wrong. The AI will do a lot better the second time.
+                You might need to adjust your own expectations as well. If you want a big project done, the AI
+                probably can't do it all in one sitting. Also, sometimes, you might have to restart in a different
+                conversation or even a different AI. <br><strong>HINT:</strong> You can reuse prompts!
+            </p>
+<a href="https://support.lesley.edu/support/solutions/articles/4000228491-using-ai-effectively-a-quick-reference-guide"
+            target="_blank">Source</a>
+        <div id="next" role="button" tabindex="0" onclick="window.location.href='lesson3.html';">I'm Done!</div>
+    </body>
+</html>

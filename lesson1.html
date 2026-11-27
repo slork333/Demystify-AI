@@ -1,0 +1,84 @@
+<html>
+    <head>
+        <meta charset="utf-8" lang="en">
+        <title>Lesson 1: AI Fundamentals</title>
+        <style>
+body {
+    background-color: rgb(175, 175, 175);
+
+}
+#pic {
+    position: relative;
+    top: 50%;
+    left: 50%;
+    width: 40%;
+    height: 40%;
+    transform: translate(-50%, -50%);
+}
+#side {
+	position: absolute;
+	top: 0;
+	left: 0;
+	width: 200px;
+	height: 100%;
+	background-color: rgb(30, 189, 141);
+}
+#continue-button {
+    position: absolute;
+    bottom: 2.5%;
+    left: 2.5%;
+    width: auto;
+    height: 25px;
+}
+#done-button {
+    position: absolute;
+    bottom: 2.5%;
+    left: 2.5%;
+    width: auto;
+    height: auto;
+}
+.module {
+    position: absolute;
+    top: 0;
+    left: 200px;
+    width: calc(100% - 200px);
+    height: 100%;
+    background-color: rgb(11, 88, 86);
+}
+.button {
+    cursor: pointer;
+}
+
+        </style>
+    </head>
+    <body>
+        <nav id="side" aria-label="side-bar">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="lesson1.html">Lesson 1: AI Fundamentals</a></li>
+                <li><a href="lesson2.html">Lesson 2: How to Use AI</a></li>
+                <li><a href="lesson3.html">Lesson 3: AI Ethics</a></li>
+                <li><a href="reference.html">Reference Page</a></li>
+            </ul>
+        </nav>
+        <div class="module" id="module-1">
+            <p style="color: white">An AI takes input from thousands of sources in order to predict patterns,
+                 to put it simply. Try building this simple AI below. Your goal is to get
+                 the AI to correctly decide whether each color is red, orange, yellow, green, blue, indigo, or violet.
+                 Then, we'll evaluate how close the AI's predictions are to the actual colors.
+                 Sort these ten colors below and see what happens. Click on the small color box that you think the big color
+                 box in the middle best represents.</p>
+            <div id="pic"></div>
+            <div id="continue-button" role="button" class="button">Continue</div>
+        </div>
+        <div class="module" id="module-2">
+            <p style="color: white; padding: 10px;">Wasn't that hard? How do you decide if a gray goes in which color? What about colors that you never
+                got a chance to sort? This is actually a great example of how AI works! Without enough data, AI
+                can't predict patterns accurately. In reality, real AIs take a lot more data than just ten test cases.
+                AI models need to be trained extensively to work. For now, try completing more rounds of sorting below.
+                Hit the "I'm Done!" button when you think the AI will work correctly.</p>
+            <div id="done-button" role="button" class="button">I'm Done!</div>
+        </div>
+        <script src="lesson1js.js"></script>
+    </body>
+</html>
