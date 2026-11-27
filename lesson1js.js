@@ -157,7 +157,7 @@ async function runProgram() {
     data.module2.style.visibility = "visible";
     showResults();
     data.doneButton.style.backgroundColor = "whitesmoke";
-    createButtons(40, data.module2);
+    createButtons(30, data.module2);
     let isDone = false;
     await new Promise(async (resolve) => {
         data.doneButton.addEventListener("click", () => {
